@@ -1,5 +1,5 @@
 .pictures {
-    width: 50%;
+    width: 25%;
     height: auto;
 }
 
@@ -8,9 +8,9 @@ body {
 }
 
 h1 {
-    front size: 50px;
-    }
+    font-size: 50px;
+}
 
 h6 {
-    front size: 40px;
-     }
+    font-size: 40px;
+}

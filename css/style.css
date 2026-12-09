@@ -1,5 +1,9 @@
 @import url("global.css");
+@import url("button.css");
+
 @import url("signupform.css");
 @import url("homepage.css");
 @import url("course-plan.css");
 
+@import url("footer.css");
+@import url("header.css");

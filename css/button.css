@@ -1,0 +1,12 @@
+.button {
+    display: inline-block;
+    background-color: #b89b72;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+
+    &:hover {
+        background-color: #92744d;
+    }
+}

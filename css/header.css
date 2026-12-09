@@ -1,0 +1,39 @@
+ header {
+     background-color: #252b29;
+     color: white;
+     padding: 15px 5%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ header h2 {
+     margin: 0;
+ }
+
+ nav a {
+     color: white;
+     text-decoration: none;
+     margin-left: 15px;
+ }
+
+ nav a:hover {
+     color: #b89b72;
+ }
+
+ @media (max-width: 768px) {
+
+     header {
+         flex-direction: column;
+         text-align: center;
+     }
+
+     nav {
+         margin-top: 15px;
+     }
+
+     nav a {
+         display: inline-block;
+         margin: 5px;
+     }
+ }

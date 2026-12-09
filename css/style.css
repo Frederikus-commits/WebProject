@@ -1,14 +1,4 @@
-/* =========================================
-   DAS HÜTTENGYM
-   LUXURY ALPINE FITNESS
-   ========================================= */
-
-
-/* 1. GRUNDEINSTELLUNGEN */
-
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
@@ -17,628 +7,224 @@ html {
 }
 
 body {
-    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    font-family: Arial, sans-serif;
     background-color: #f7f5f0;
     color: #252525;
     line-height: 1.6;
 }
 
-img {
-    max-width: 100%;
-    display: block;
-}
-
-a {
-    text-decoration: none;
-}
-
-
-/* 2. NAVIGATION */
-
 header {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    padding: 30px 8%;
-
+    background-color: #252b29;
+    color: white;
+    padding: 15px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    z-index: 1000;
-
-    transition: background-color 0.3s ease;
 }
 
-.logo {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 28px;
-    font-weight: 500;
-    color: #ffffff;
-    letter-spacing: 2px;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 25px;
+header h2 {
+    margin: 0;
 }
 
 nav a {
-    color: #ffffff;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-
-    transition: color 0.3s ease;
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
 }
 
 nav a:hover {
-    color: #d4b483;
+    color: #b89b72;
 }
-
-/* Navigation beim Scrollen */
-
-header.scrolled {
-    position: fixed;
-    background-color: #252b29;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-}
-
-
-/* 3. STARTSEITE MIT BERGPANORAMA */
 
 .hero {
-    width: 100%;
-    height: 100vh;
-    min-height: 650px;
-
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.35),
-            rgba(0, 0, 0, 0.65)
-        ),
-        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800');
-
-    background-position: center;
+    background-image: url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800");
     background-size: cover;
-    background-repeat: no-repeat;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
+    background-position: center;
+    min-height: 550px;
+    padding: 150px 20px;
     text-align: center;
-    color: #ffffff;
-
-    padding: 100px 20px 40px;
-}
-
-.hero-content {
-    max-width: 950px;
-    margin: auto;
-}
-
-.hero-small {
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 6px;
-    text-transform: uppercase;
-
-    color: #e0c49a;
-    margin-bottom: 25px;
+    color: white;
+    background-color: #252b29;
 }
 
 .hero h1 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(48px, 7vw, 95px);
-    font-weight: 400;
-    letter-spacing: 3px;
-
-    margin-bottom: 25px;
+    font-size: 48px;
+    text-shadow: 2px 2px 5px black;
 }
 
 .hero p {
-    font-size: 17px;
-    font-weight: 300;
-    line-height: 2;
-
-    max-width: 750px;
-    margin: 0 auto 40px;
+    font-size: 18px;
+    max-width: 600px;
+    margin: 20px auto 35px;
+    text-shadow: 1px 1px 4px black;
 }
-
-
-/* 4. GOLDENE BUTTONS */
 
 .button {
     display: inline-block;
-
     background-color: #b89b72;
-    color: #ffffff;
-
-    padding: 17px 38px;
-
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-
-    border: 1px solid #b89b72;
-    cursor: pointer;
-
-    transition: all 0.3s ease;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
 }
 
 .button:hover {
     background-color: #92744d;
-    border-color: #92744d;
-
-    transform: translateY(-3px);
-
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
-
-
-/* 5. ALLGEMEINE ABSCHNITTE */
 
 section {
-    padding: 110px 10%;
+    padding: 70px 10%;
+    text-align: center;
 }
 
-.section-label {
-    font-size: 12px;
-    font-weight: 600;
-
-    letter-spacing: 4px;
-    text-transform: uppercase;
-
-    color: #aa8c63;
-
-    margin-bottom: 20px;
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
 }
-
-.section-title {
-    font-family: 'Playfair Display', Georgia, serif;
-
-    font-size: clamp(35px, 4vw, 52px);
-    font-weight: 400;
-
-    color: #252525;
-
-    margin-bottom: 30px;
-}
-
-.section-text {
-    font-size: 15px;
-    font-weight: 400;
-
-    line-height: 2;
-    color: #666666;
-}
-
-
-/* 6. ÜBER DAS HÜTTENGYM */
 
 .about {
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-    gap: 80px;
-
+    display: flex;
     align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+    text-align: left;
+}
 
-    background-color: #f7f5f0;
+.about div {
+    width: 50%;
 }
 
 .about img {
-    width: 100%;
-    height: 500px;
-
-    object-fit: cover;
-
-    box-shadow: 15px 15px 0 #e8e2d7;
+    width: 50%;
+    border-radius: 5px;
 }
 
-.about .section-text {
-    max-width: 550px;
-}
-
-
-/* 7. TRAININGSANGEBOTE */
-
-.services {
+#training {
     background-color: #ece9e2;
-    text-align: center;
 }
 
-.services .section-title {
-    margin-bottom: 20px;
-}
-
-.service-grid {
-    display: grid;
-
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-
-    margin-top: 60px;
-}
-
-.service-card {
-    background-color: #ffffff;
-
-    padding-bottom: 35px;
-
-    overflow: hidden;
-
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
-
-.service-card:hover {
-    transform: translateY(-10px);
-
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
-}
-
-.service-card img {
-    width: 100%;
-    height: 280px;
-
-    object-fit: cover;
-
-    transition: transform 0.5s ease;
-}
-
-.service-card:hover img {
-    transform: scale(1.05);
-}
-
-.service-card h3 {
-    font-family: 'Playfair Display', Georgia, serif;
-
-    font-size: 25px;
-    font-weight: 400;
-
-    color: #252525;
-
-    margin: 30px 15px 15px;
-}
-
-.service-card p {
-    font-size: 13px;
-    line-height: 1.9;
-
-    color: #777777;
-
-    padding: 0 25px;
-}
-
-
-/* 8. WELLNESSBEREICH */
-
-.wellness {
-    min-height: 550px;
-
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.6),
-            rgba(0, 0, 0, 0.6)
-        ),
-        url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1800');
-
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-
+.training {
     display: flex;
-    flex-direction: column;
-
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-
-    color: #ffffff;
+    gap: 25px;
+    margin-top: 40px;
 }
 
-.wellness .section-label {
-    color: #e0c49a;
+.card {
+    background-color: white;
+    width: 33%;
+    padding-bottom: 20px;
+    border-radius: 5px;
+    overflow: hidden;
 }
 
-.wellness h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-
-    font-size: clamp(36px, 5vw, 55px);
-    font-weight: 400;
-
-    color: #ffffff;
-
-    margin-bottom: 25px;
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
 }
 
-.wellness p {
-    max-width: 650px;
-
-    font-size: 15px;
-    line-height: 2;
-
-    color: #eeeeee;
-
-    margin-bottom: 35px;
+.card h3 {
+    margin: 20px 10px 10px;
 }
 
-
-/* 9. MITGLIEDSCHAFT */
-
-.membership {
-    background-color: #f7f5f0;
-    text-align: center;
+.card p {
+    padding: 0 20px;
+    font-size: 14px;
 }
 
-.membership-box {
-    max-width: 750px;
-
-    margin: 0 auto;
-    padding: 60px;
-
-    border: 1px solid #c9b99d;
-
-    background-color: #ffffff;
-}
-
-.membership-box h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-
-    font-size: clamp(32px, 4vw, 45px);
-    font-weight: 400;
-
-    color: #252525;
-
-    margin-bottom: 25px;
-}
-
-.membership-box p {
-    font-size: 15px;
-    line-height: 2;
-
-    color: #666666;
-
-    margin-bottom: 30px;
-}
-
-
-/* 10. KONTAKTBEREICH */
-
-.contact {
+#wellness {
+    background-image: url("https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1800");
+    background-size: cover;
+    background-position: center;
     background-color: #252b29;
-
-    color: #ffffff;
-
-    text-align: center;
-
-    padding: 110px 10%;
+    color: white;
+    padding: 100px 10%;
+    text-shadow: 1px 1px 4px black;
 }
 
-.contact .section-label {
-    color: #d4b483;
+#wellness p {
+    max-width: 600px;
+    margin: 20px auto;
 }
 
-.contact h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-
-    font-size: clamp(32px, 4vw, 48px);
-    font-weight: 400;
-
-    color: #ffffff;
-
-    margin-bottom: 25px;
+#wellness .button {
+    margin-top: 20px;
+    text-shadow: none;
 }
 
-.contact p {
-    font-size: 15px;
-    line-height: 2;
-
-    color: #d0d0d0;
-
-    max-width: 700px;
-    margin: 0 auto;
+#membership {
+    background-color: #f7f5f0;
 }
 
-.contact .button {
+#membership p {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+#membership .button {
     margin-top: 20px;
 }
 
+#contact {
+    background-color: #252b29;
+    color: white;
+}
 
-/* 11. FOOTER */
+#contact .button {
+    margin-top: 20px;
+}
 
 footer {
     background-color: #171b19;
-
-    color: #aaaaaa;
-
+    color: white;
     text-align: center;
-
-    padding: 35px 20px;
-
-    font-size: 12px;
-    line-height: 2;
-
-    letter-spacing: 1px;
+    padding: 20px;
+    font-size: 13px;
 }
-
-
-/* 12. ANIMATIONEN */
-
-.fade-in {
-    opacity: 0;
-
-    transform: translateY(40px);
-
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
-}
-
-.fade-in.visible {
-    opacity: 1;
-
-    transform: translateY(0);
-}
-
-
-/* 13. TABLET-ANSICHT */
-
-@media (max-width: 1000px) {
-
-    header {
-        padding: 25px 5%;
-    }
-
-    nav {
-        gap: 15px;
-    }
-
-    nav a {
-        font-size: 10px;
-    }
-
-    .about {
-        gap: 40px;
-    }
-
-    .service-grid {
-        gap: 20px;
-    }
-
-    section {
-        padding: 80px 6%;
-    }
-
-}
-
-
-/* 14. HANDY-ANSICHT */
 
 @media (max-width: 768px) {
 
     header {
         flex-direction: column;
-        gap: 20px;
-
-        padding: 20px;
-    }
-
-    .logo {
-        font-size: 24px;
+        text-align: center;
     }
 
     nav {
-        display: flex;
-        flex-wrap: wrap;
-
-        justify-content: center;
-
-        gap: 12px;
+        margin-top: 15px;
     }
 
     nav a {
-        font-size: 10px;
-        letter-spacing: 1px;
-    }
-
-    .hero {
-        min-height: 650px;
-        padding-top: 160px;
-    }
-
-    .hero-small {
-        font-size: 10px;
-        letter-spacing: 3px;
+        display: inline-block;
+        margin: 5px;
     }
 
     .hero h1 {
-        font-size: 48px;
-    }
-
-    .hero p {
-        font-size: 14px;
+        font-size: 36px;
     }
 
     section {
-        padding: 70px 6%;
-    }
-
-    .section-title {
-        font-size: 36px;
+        padding: 50px 5%;
     }
 
     .about {
-        grid-template-columns: 1fr;
-        gap: 40px;
+        flex-direction: column;
+    }
+
+    .about div {
+        width: 100%;
     }
 
     .about img {
-        height: 350px;
+        width: 100%;
     }
 
-    .service-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
+    .training {
+        flex-direction: column;
     }
 
-    .service-card img {
-        height: 250px;
-    }
-
-    .wellness {
-        min-height: 500px;
-    }
-
-    .wellness h2 {
-        font-size: 36px;
-    }
-
-    .membership-box {
-        padding: 35px 20px;
-    }
-
-    .contact {
-        padding: 80px 6%;
-    }
-
-    .contact h2 {
-        font-size: 34px;
-    }
-
-    footer {
-        font-size: 11px;
-    }
-
-}
-
-
-/* 15. SEHR KLEINE HANDYS */
-
-@media (max-width: 400px) {
-
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .logo {
-        font-size: 21px;
-    }
-
-    .button {
-        padding: 15px 25px;
-        font-size: 10px;
-    }
-
-    .section-title {
-        font-size: 30px;
+    .card {
+        width: 100%;
     }
 
 }

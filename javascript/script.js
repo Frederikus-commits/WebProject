@@ -3,7 +3,6 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // 1. SANFTES SCROLLEN
 
     const links = document.querySelectorAll('a[href^="#"]');
 
@@ -28,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // 2. ANIMATIONEN BEIM SCROLLEN
+    
 
     const bereiche = document.querySelectorAll(
         ".about, .service-card, .membership-box"
@@ -64,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // 3. NAVIGATION BEIM SCROLLEN
+
 
     const header = document.querySelector("header");
 

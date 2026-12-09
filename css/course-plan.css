@@ -1,0 +1,33 @@
+.pictures {
+    width: 50%;
+
+    height: auto;
+}
+
+/* body {
+    background-color:antiquewhite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} */
+
+h1 {
+    font-size: 30px;
+}
+h2{
+    font-size: 30px;
+}
+h3{
+    font-size: 30px; 
+}
+h4{
+    font-size: 30px;
+}
+h5{
+    font-size: 40px;
+}
+
+h6 {
+    font-size: 30px;
+    font-weight: 400;
+}

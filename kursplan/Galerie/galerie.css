@@ -1,8 +1,11 @@
 .pictures {
-    background-color: antiquewhite;
     width: 50%;
     text-align: center;
 }
 h1 {
     font-size: 30px;
+}
+
+body {
+    background-color: antiquewhite;
 }

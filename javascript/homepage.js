@@ -5,6 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
     smoothScroll();
     fadeIn();
     headerScroll();
+    trainerAuswahl();
 });
 
 function smoothScroll() {
@@ -60,4 +61,27 @@ function headerScroll() {
             }
         }
     });
+}
+function trainerAuswahl() {
+
+    const buttons = document.querySelectorAll(".trainer-button");
+    const trainerDropdown = document.querySelector("#trainer");
+    const probetraining = document.querySelector("#probetraining");
+
+    buttons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const trainerName = button.getAttribute("data-trainer");
+
+            trainerDropdown.value = trainerName;
+
+            probetraining.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        });
+
+    });
+
 }

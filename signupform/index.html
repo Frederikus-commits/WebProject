@@ -72,18 +72,58 @@
         <div class="tariff-grid">
 
             <div class="tariff-card">
-                <h3>Basic</h3>
-                <p>Unser Einsteigertarif</p>
+                 <h3>Basic</h3>
+        <h2>20,99 € / Monat</h2>
+        <p>Perfekt für Einsteiger</p>
+
+        <ul>
+            <li>✓ Zugang zum Fitnessstudio</li>
+            <li>✓ Moderne Trainingsgeräte</li>
+            <li>✓ Umkleiden und Duschen</li>
+            <li>✓ Kostenloses WLAN</li>
+        </ul>
+
+        <button class="tariff-button" data-tariff="Basic">
+            Tarif auswählen
+        </button>
             </div>
 
             <div class="tariff-card">
-                <h3>Premium</h3>
-                <p>Für ambitionierte Sportler</p>
+                 <h3>Premium</h3>
+        <h2>35,99 € / Monat</h2>
+        <p>Für ambitionierte Sportler</p>
+
+        <ul>
+            <li>✓ Alle Basic-Leistungen</li>
+            <li>✓ Zugang zu Gruppenkursen</li>
+            <li>✓ Sauna und Wellnessbereich</li>
+            <li>✓ Individueller Trainingsplan</li>
+            <li>✓ Getränke inklusive</li>
+        </ul>
+
+        <button class="tariff-button" data-tariff="Premium">
+            Tarif auswählen
+        </button>
             </div>
 
             <div class="tariff-card">
                 <h3>Premium Plus</h3>
-                <p>Das komplette Trainingserlebnis</p>
+        <h2>59,99 € / Monat</h2>
+        <p>Das komplette Trainingserlebnis</p>
+
+        <ul>
+            <li>✓ Alle Premium-Leistungen</li>
+            <li>✓ Personal Training (2x monatlich)</li>
+            <li>✓ Ernährungsberatung</li>
+            <li>✓ Exklusive Wellnessangebote</li>
+            <li>✓ Individuelle Trainingsbetreuung</li>
+            <li>✓ Kostenlose Gästetickets (2x monatlich)</li>
+        </ul>
+
+        <button class="tariff-button" data-tariff="Premium Plus">
+            Tarif auswählen
+        </button>
+
             </div>
 
         </div>
@@ -92,28 +132,40 @@
         <h2> Unsere Trainer</h2>
         <div class="trainer-grid">
             <div class="trainer-card">
-                <h3> Senfbert</h3>
-                <h4>Bankdrücken</h4>
-                <p>Spezialisiert auf Bankdrücken und Krafttraining</p>
+                <h3> Max Berger</h3>
+                <h4>Krafttraining & Bankdrücken</h4>
+                <p> Spezialisiert auf Muskelaufbau, Maximalkraft und die richtige Technik beim Krafttraining.</p>
+                <button class="trainer-button" data-trainer="Max Berger">
+                    Probetraining buchen
+                </button>
             </div>
             <div class="trainer-card">
-                <h3>Hydrostrahl</h3>
-                <h4>Hyrox</h4>
-                <p> Spezialist für Hyrox Wettkämpfe</p>
+                <h3>Lukas Steiner</h3>
+                <h4>HYROX & Ausdauer</h4>
+                <p> Experte für funktionelles Training, Ausdauer und die Vorbereitung auf HYROX-Wettkämpfe.</p>
+                <button class="trainer-button" data-trainer="Lukas Steiner">
+                    Probetraining buchen
+                </button>
             </div>
             <div class="trainer-card">
-                <h3>Trainer 2</h3>
-                <h4>Pilates</h4>
-                <p>Spezialisiert auf Beweglichkeit und Körperkontrolle.</p>
+                <h3>Sophie Keller</h3>
+                <h4>Pilates & Beweglichkeit</h4>
+                <p>Spezialisiert auf Pilates, Körperhaltung, Flexibilität und die Stärkung der Tiefenmuskulatur.</p>
+                <button class="trainer-button" data-trainer="Sophie Keller">
+                    Probetraining buchen
+                </button>
             </div>
             <div class="trainer-card">
-                <h3>Trainer 4</h3>
-                <h4>Muskelaufbau</h4>
-                <p>Spezialisiert auf Muskelaufbau und Trainingsplanung.</p>
+                <h3>Leon Fischer</h3>
+                <h4>Muskelaufbau & Trainingsplanung</h4>
+                <p>Erstellt individuelle Trainingspläne für gezielten Muskelaufbau und langfristige Fitnessziele.</p>
+                <button class="trainer-button" data-trainer="Leon Fischer">
+                    Probetraining buchen
+                </button>
             </div>
         </div>
 
-        <div class="form-box">
+        <div class="form-box" id="probetraining">
             <h2>Probetraining vereinbaren</h2>
 
             <p>Wähle deinen Trainer für ein kostenloses Probetraining aus.</p>
@@ -122,10 +174,17 @@
 
             <select id="trainer" name="trainer">
 
-                <option value="Senfbert">Senfbert</option>
-                <option value="trainer2">Trainer 2</option>
-                <option value="trainer3">Trainer 3</option>
+                <option value="Max Berger">Max Berger</option>
+                <option value="Lukas Steiner">Lukas Steiner</option>
+                <option value="Sophie Keller">Sophie Keller</option>
+                <option value="Leon Fischer">Leon Fischer</option>
+
             </select>
+            <br><br>
+
+            <label for="termin">Wunschtermin auswählen:</label>
+
+            <input type="datetime-local" id="termin" name="termin">
         </div>
     </section>
 

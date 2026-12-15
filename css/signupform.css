@@ -1,7 +1,8 @@
-/* body {
+body {
     color: rgb(92, 119, 19);
     text-align: center;
-} */
+    margin: 0;
+}
 h1 {
     color: black;
     text-align: left;
@@ -57,13 +58,7 @@ h1 {
     grid-template-columns: repeat(2,1fr);
     gap: 20px;
 }
-.trainer-card {
-    background-color: rgba(255, 255, 255, 0.7);
-    border-radius: 15px;
-    padding: 25px;
-    color: black;
-    text-align: left;
-}
+
 .tariff-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -71,15 +66,95 @@ h1 {
     max-width: 1000px;
     margin: 40px auto;
 }
-.tariff-card {
-    background-color: rgba(255, 255, 255, 0.7);
-    backdrop-filter: blur(0px);
-    border-radius: 15px;
-    padding: 30px;
-    min-height: 300px;
-    color: black;
+.tariff-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-top: 25px;
 }
+
+.tariff-card li {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
 .registration h2 {
     margin-top: 60px;
     color: white;
+}
+
+
+input[type="submit"]:hover {
+    background-color: #2e7d32;
+    transform: scale(1.05);
+}
+.row input:focus,
+.row select:focus {
+    outline: none;
+    border: 2px solid green;
+    background-color: #f0fff0;
+}
+.trainer-button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.trainer-button:hover {
+    background-color: darkgreen;
+    transform: scale(1.05);
+}
+.trainer-card {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    padding: 30px;
+    color: black;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.trainer-card:hover {
+    transform: scale(1.05);
+    border-color: green;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+.tariff-button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.tariff-button:hover {
+    background-color: darkgreen;
+    transform: scale(1.05);
+}
+.tariff-card {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    padding: 30px;
+    min-height: 400px;
+    color: black;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.tariff-card:hover {
+    transform: scale(1.05);
+    border-color: green;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }

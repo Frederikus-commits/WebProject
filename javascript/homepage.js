@@ -100,16 +100,16 @@ function tarifAuswahl() {
 let Vorname = document.getElementById("Vorname");
 let progressfill = document.querySelector(".progress-fill");
 let Nachname = document.getElementById("Nachname");
-let email=document.getElementById("email");
-let geburtsdatum=document.getElementById("geburtsdatum");
-let telefon=document.getElementById("telefon");
-let dropdowntariff=document.getElementById("dropdowntariff");
+let email = document.getElementById("email");
+let geburtsdatum = document.getElementById("geburtsdatum");
+let telefon = document.getElementById("telefon");
+let dropdowntariff = document.getElementById("dropdowntariff");
 console.log("Vorname", Vorname)
-console.log("nachname",Nachname)
-console.log("email",email)
-console.log("geburtsdatum",geburtsdatum)
-console.log("telefon",telefon)
-console.log("dropdowntariff",dropdowntariff)
+console.log("nachname", Nachname)
+console.log("email", email)
+console.log("geburtsdatum", geburtsdatum)
+console.log("telefon", telefon)
+console.log("dropdowntariff", dropdowntariff)
 
 
 
@@ -145,4 +145,13 @@ dropdowntariff.addEventListener("input", function () {
         progressfill.style.width = "99%";
     }
 });
+let itemcount = 0;
+const checkoutcounter = document.getElementById("cart-count");
+const buttons = document.querySelectorAll(".produktkarte button");
+buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+        itemcount++;
+    });
+});
+
 

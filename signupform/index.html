@@ -25,7 +25,7 @@
     </header>
 
     <section class="registration">
-        <div class="form-box">
+        <div class="form-box" id="anmeldung">
             <h1>Anmeldeformular</h1>
             <form action="submit.html" method="post">
                 <div class="row">
@@ -55,9 +55,9 @@
                     </div>
                     <div>
                         <label for="dropdown">Mitgliedschaft auswählen:</label>
-                        <select name="dropdown" id="dropdown">
+                        <select name="dropdown" id="dropdowntariff">
                             <option value="Basic">Basic</option>
-                            <option value="Plus">Plus</option>
+                            <option value="Premium">Premium</option>
                             <option value="Premium Plus">Premium Plus</option>
                         </select>
                     </div>
@@ -72,62 +72,66 @@
         <div class="tariff-grid">
 
             <div class="tariff-card">
-                 <h3>Basic</h3>
-        <h2>20,99 € / Monat</h2>
-        <p>Perfekt für Einsteiger</p>
+                <h3>Basic</h3>
+                <h2>20,99 € / Monat</h2>
+                <p>Perfekt für Einsteiger</p>
 
-        <ul>
-            <li>✓ Zugang zum Fitnessstudio</li>
-            <li>✓ Moderne Trainingsgeräte</li>
-            <li>✓ Umkleiden und Duschen</li>
-            <li>✓ Kostenloses WLAN</li>
-        </ul>
+                <ul>
+                    <li>✓ Zugang zum Fitnessstudio</li>
+                    <li>✓ Moderne Trainingsgeräte</li>
+                    <li>✓ Umkleiden und Duschen</li>
+                    <li>✓ Kostenloses WLAN</li>
+                </ul>
 
-        <button class="tariff-button" data-tariff="Basic">
-            Tarif auswählen
-        </button>
+                <button class="tariff-button" data-tariff="Basic">
+                    Tarif auswählen
+                </button>
             </div>
 
             <div class="tariff-card">
-                 <h3>Premium</h3>
-        <h2>35,99 € / Monat</h2>
-        <p>Für ambitionierte Sportler</p>
+                <h3>Premium</h3>
+                <h2>35,99 € / Monat</h2>
+                <p>Für ambitionierte Sportler</p>
 
-        <ul>
-            <li>✓ Alle Basic-Leistungen</li>
-            <li>✓ Zugang zu Gruppenkursen</li>
-            <li>✓ Sauna und Wellnessbereich</li>
-            <li>✓ Individueller Trainingsplan</li>
-            <li>✓ Getränke inklusive</li>
-        </ul>
+                <ul>
+                    <li>✓ Alle Basic-Leistungen</li>
+                    <li>✓ Zugang zu Gruppenkursen</li>
+                    <li>✓ Sauna und Wellnessbereich</li>
+                    <li>✓ Individueller Trainingsplan</li>
+                    <li>✓ Getränke inklusive</li>
+                </ul>
 
-        <button class="tariff-button" data-tariff="Premium">
-            Tarif auswählen
-        </button>
+                <button class="tariff-button" data-tariff="Premium">
+                    Tarif auswählen
+                </button>
             </div>
 
             <div class="tariff-card">
                 <h3>Premium Plus</h3>
-        <h2>59,99 € / Monat</h2>
-        <p>Das komplette Trainingserlebnis</p>
+                <h2>59,99 € / Monat</h2>
+                <p>Das komplette Trainingserlebnis</p>
 
-        <ul>
-            <li>✓ Alle Premium-Leistungen</li>
-            <li>✓ Personal Training (2x monatlich)</li>
-            <li>✓ Ernährungsberatung</li>
-            <li>✓ Exklusive Wellnessangebote</li>
-            <li>✓ Individuelle Trainingsbetreuung</li>
-            <li>✓ Kostenlose Gästetickets (2x monatlich)</li>
-        </ul>
+                <ul>
+                    <li>✓ Alle Premium-Leistungen</li>
+                    <li>✓ Personal Training (2x monatlich)</li>
+                    <li>✓ Ernährungsberatung</li>
+                    <li>✓ Exklusive Wellnessangebote</li>
+                    <li>✓ Individuelle Trainingsbetreuung</li>
+                    <li>✓ Kostenlose Gästetickets (2x monatlich)</li>
+                </ul>
 
-        <button class="tariff-button" data-tariff="Premium Plus">
-            Tarif auswählen
-        </button>
+                <button class="tariff-button" data-tariff="Premium Plus">
+                    Tarif auswählen
+                </button>
 
             </div>
 
         </div>
     </section>
+    <div class="progress-container">
+        <div class="progress-fill">
+        </div>
+    </div>
     <section class="trial-training">
         <h2> Unsere Trainer</h2>
         <div class="trainer-grid">

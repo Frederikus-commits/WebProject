@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hüttengym Shop</title>
+<link rel="stylesheet" href="../css/shop.css">
+</head>
+<body>
+
+<header>
+<h1>HÜTTENGYM</h1>
+<nav>
+<a href="../index.html">Startseite</a>
+<a href="../Historie/index.html">Historie</a>
+<a href="index.html">Shop</a>
+</nav>
+</header>
+
+<section class="intro">
+<h1>HÜTTENGYM SHOP</h1>
+<p>Exklusive Essentials für deinen aktiven Lifestyle.</p>
+</section>
+
+<section class="produkte">
+
+<div class="produkt">
+<div class="bild">🥤</div>
+<h2>Hüttengym Trinkflasche</h2>
+<p>Stilvolle Edelstahlflasche für dein Training.</p>
+<h3>29,90 €</h3>
+<button onclick="hinzufuegen('Trinkflasche',29.90)">In den Warenkorb</button>
+</div>
+
+<div class="produkt">
+<div class="bild">🧘</div>
+<h2>Hüttengym Yogamatte</h2>
+<p>Premium Yogamatte für Training und Entspannung.</p>
+<h3>59,90 €</h3>
+<button onclick="hinzufuegen('Yogamatte',59.90)">In den Warenkorb</button>
+</div>
+
+<div class="produkt">
+<div class="bild">🎒</div>
+<h2>Hüttengym Sporttasche</h2>
+<p>Elegante Sporttasche für deinen Gym-Alltag.</p>
+<h3>89,90 €</h3>
+<button onclick="hinzufuegen('Sporttasche',89.90)">In den Warenkorb</button>
+</div>
+
+</section>
+
+<section class="warenkorb">
+<h2>Dein Warenkorb</h2>
+<ul id="artikel"></ul>
+<h3>Gesamt: <span id="gesamt">0,00</span> €</h3>
+<button onclick="leeren()">Warenkorb leeren</button>
+</section>
+
+<footer>
+<p>© 2026 Hüttengym | Luxury Alpine Fitness</p>
+</footer>
+
+<script>
+let gesamt = 0;
+
+function hinzufuegen(name, preis) {
+gesamt += preis;
+let artikel = document.createElement("li");
+artikel.textContent = name + " - " + preis.toFixed(2).replace(".", ",") + " €";
+document.getElementById("artikel").appendChild(artikel);
+document.getElementById("gesamt").textContent = gesamt.toFixed(2).replace(".", ",");
+}
+
+function leeren() {
+gesamt = 0;
+document.getElementById("artikel").innerHTML = "";
+document.getElementById("gesamt").textContent = "0,00";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f5f0e8;
+color: #463c32;
+}
+
+header {
+background: #ded3c3;
+padding: 20px;
+text-align: center;
+}
+
+header h1 {
+letter-spacing: 5px;
+}
+
+nav a {
+color: #463c32;
+text-decoration: none;
+margin: 15px;
+}
+
+nav a:hover {
+color: #9a8065;
+}
+
+.intro {
+text-align: center;
+padding: 65px 20px;
+}
+
+.intro h1 {
+font-size: 35px;
+letter-spacing: 4px;
+}
+
+.produkte {
+display: flex;
+justify-content: center;
+gap: 30px;
+padding: 30px;
+flex-wrap: wrap;
+}
+
+.produkt {
+background: #fffaf3;
+padding: 25px;
+width: 260px;
+text-align: center;
+border-radius: 10px;
+box-shadow: 0 4px 15px #00000012;
+}
+
+.bild {
+font-size: 75px;
+background: #e8dfd2;
+padding: 45px;
+border-radius: 8px;
+}
+
+.produkt h2 {
+font-size: 20px;
+}
+
+.produkt p {
+font-size: 14px;
+line-height: 1.6;
+}
+
+button {
+background: #806b55;
+color: white;
+border: none;
+padding: 12px 20px;
+cursor: pointer;
+border-radius: 5px;
+}
+
+button:hover {
+background: #5d4c3b;
+}
+
+.warenkorb {
+text-align: center;
+padding: 50px 20px;
+}
+
+.warenkorb ul {
+list-style: none;
+padding: 0;
+}
+
+.warenkorb li {
+margin: 10px;
+}
+
+footer {
+background: #ded3c3;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+.produkte {
+padding: 15px;
+}
+
+.produkt {
+width: 100%;
+max-width: 300px;
+}
+}

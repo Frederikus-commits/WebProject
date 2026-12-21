@@ -1,0 +1,29 @@
+.news-section {
+    background-color: antiquewhite;
+    padding: 1rem;
+
+    h1 {
+        font-size: 30px;
+        color: white;
+    }
+    
+    h3 {
+        font-size: 20px;
+        margin: 3px;
+    }
+    
+    h4 {
+        font-size: 20px;
+        margin: 3px;
+    }
+    
+    h5 {
+        font-size: 20px;
+        margin: 3px;
+    }
+    
+    h6 {
+        margin: 3px;
+        font-size: 20px;
+    }
+}

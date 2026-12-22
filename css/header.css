@@ -11,6 +11,11 @@
      margin: 0;
  }
 
+ header h2 a {
+     color: inherit;
+     text-decoration: none;
+ }
+
  nav a {
      color: white;
      text-decoration: none;

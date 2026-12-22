@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Das Hüttengym</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h2 class="site-title"><a href="/">Das Hüttengym</a></h2>
+        <nav aria-label="Hauptnavigation">
+            <a href="/">Startseite</a>
+            <a href="/galerie/">Galerie</a>
+            <a href="/news-section/">News</a>
+            <a href="/kursplan/">Kursplan</a>
+            <a href="/signupform/">Anmeldung</a>
+            <a href="/historie/">Historie</a>
+            <a href="/shop/">Shop</a>
+            <a href="/login/">Login</a>
+        </nav>
+    </header>
+
+    <main class="login-page">
+        <section class="login-container" aria-labelledby="login-title">
+            <div class="login-box">
+                <h1 id="login-title" class="login-title">Willkommen zurück</h1>
+                <p class="login-description">Melde dich bei deinem Hüttengym-Konto an.</p>
+
+                <form class="login-form" method="post">
+                    <div class="form-field">
+                        <label for="email">E-Mail-Adresse</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="password">Passwort</label>
+                        <input type="password" id="password" name="password" autocomplete="current-password" required>
+                    </div>
+
+                    <button class="login-button" type="submit">Anmelden</button>
+                </form>
+
+                <p class="login-signup-link">
+                    Noch kein Konto? <a href="/signupform/">Jetzt anmelden</a>
+                </p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

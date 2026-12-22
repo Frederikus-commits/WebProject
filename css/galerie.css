@@ -1,0 +1,29 @@
+.galerie {
+    background-color: antiquewhite;
+    padding: 1rem;
+    
+    .galerie-images {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .pictures {
+        display: block;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .col {
+        flex: 1;
+        
+        display: block;
+    }
+    
+    h1 {
+        font-size: 30px;
+        margin-top: 0;
+    }
+}
+

@@ -1,24 +1,17 @@
 const signup = document.querySelector(".registration");
-if(signup){
+if (signup) {
 document.addEventListener("DOMContentLoaded", function () {
-    console.log("DOMContentLoaded")
     trainerAuswahl();
     tarifAuswahl();
 });
 
-let Vorname = document.getElementById("Vorname");
-let progressfill = document.querySelector(".progress-fill");
-let Nachname = document.getElementById("Nachname");
-let email = document.getElementById("email");
-let geburtsdatum = document.getElementById("geburtsdatum");
-let telefon = document.getElementById("telefon");
-let dropdowntariff = document.getElementById("dropdowntariff");
-console.log("Vorname", Vorname)
-console.log("nachname", Nachname)
-console.log("email", email)
-console.log("geburtsdatum", geburtsdatum)
-console.log("telefon", telefon)
-console.log("dropdowntariff", dropdowntariff)
+const vorname = document.getElementById("Vorname");
+const progressfill = document.querySelector(".progress-fill");
+const nachname = document.getElementById("Nachname");
+const email = document.getElementById("email");
+const geburtsdatum = document.getElementById("geburtsdatum");
+const telefon = document.getElementById("telefon");
+const dropdowntariff = document.getElementById("dropdowntariff");
 
 function trainerAuswahl() {
     const buttons = document.querySelectorAll(".trainer-button");
@@ -39,54 +32,53 @@ function trainerAuswahl() {
 
 function tarifAuswahl() {
     const buttons = document.querySelectorAll(".tariff-button");
-    const tarifDropdown = document.querySelector("#dropdown");
+    const tarifDropdown = document.getElementById("dropdowntariff");
     const anmeldung = document.querySelector("#anmeldung");
 
     buttons.forEach(function (button) {
         button.addEventListener("click", function () {
             const tarifName = button.getAttribute("data-tariff");
-            tarifDropdown.value = tarifName;
+            if (tarifDropdown) tarifDropdown.value = tarifName;
 
-            anmeldung.scrollIntoView({
-                behavior: "smooth"
-            });
+            if (anmeldung) {
+                anmeldung.scrollIntoView({ behavior: "smooth" });
+            }
         });
     });
 }
 
-Vorname.addEventListener("input", function () {
-    if (Vorname.value != "") {
+if (vorname) vorname.addEventListener("input", function () {
+    if (vorname.value !== "") {
         progressfill.style.width = "15%";
     }
 });
 
-Nachname.addEventListener("input", function () {
-    if (Nachname.value != "") {
+if (nachname) nachname.addEventListener("input", function () {
+    if (nachname.value !== "") {
         progressfill.style.width = "30%";
     }
 });
 
-email.addEventListener("input", function () {
-    if (email.value != "") {
+if (email) email.addEventListener("input", function () {
+    if (email.value !== "") {
         progressfill.style.width = "45%";
     }
 });
 
-geburtsdatum.addEventListener("input", function () {
-    if (email.value != "") {
+if (geburtsdatum) geburtsdatum.addEventListener("input", function () {
+    if (geburtsdatum.value !== "") {
         progressfill.style.width = "60%";
     }
 });
 
-telefon.addEventListener("input", function () {
-    if (email.value != "") {
+if (telefon) telefon.addEventListener("input", function () {
+    if (telefon.value !== "") {
         progressfill.style.width = "75%";
     }
 });
 
-dropdowntariff.addEventListener("input", function () {
-    console.log("dropdowntariff - input")
-    if (dropdowntariff.value != "") {
+if (dropdowntariff) dropdowntariff.addEventListener("input", function () {
+    if (dropdowntariff.value !== "") {
         progressfill.style.width = "99%";
     }
 });

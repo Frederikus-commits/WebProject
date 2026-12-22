@@ -1,76 +1,96 @@
 <!DOCTYPE html>
 <html lang="de">
-<<<<<<< HEAD
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hüttengym Shop</title>
     <link rel="stylesheet" href="../css/style.css">
-
 </head>
-
 <body>
     <header>
+        <h2>Das Hüttengym</h2>
         <nav>
-            <a href="../index.html">Homepage</a>
-            <a href="../signupform/index.html">Anmeldeformular</a>
-            <a href="index.html">Shop</a>
-            <a href="../kursplan/index.html">Galerie</a>
+            <a href="/">Startseite</a>
+            <a href="/galerie/">Galerie</a>
+            <a href="/news-section/">News</a>
+            <a href="/kursplan/">Kursplan</a>
+            <a href="/signupform/">Anmeldung</a>
+            <a href="/historie/">Historie</a>
+            <a href="/shop/">Shop</a>
         </nav>
     </header>
-    <button class="cart-button">
-        S
+
+    <button class="cart-button" type="button" aria-expanded="false" aria-controls="warenkorb">
+        Warenkorb
         <span id="cart-count">0</span>
     </button>
+
     <div id="warenkorb">
-        <h2>Dein Warenkorb</h2>
-        <ul id="warenkorb-liste"></ul>
+        <div class="warenkorb-header">
+            <h2>Dein Warenkorb</h2>
+            <button id="cart-close" type="button" aria-label="Warenkorb schließen">×</button>
+        </div>
+        <ul id="warenkorb-liste" aria-live="polite"></ul>
+        <p class="warenkorb-empty" id="warenkorb-leer">Dein Warenkorb ist leer.</p>
+        <div class="warenkorb-footer">
+            <strong>Gesamt: <span id="cart-total">0,00 €</span></strong>
+            <button id="cart-clear" type="button">Warenkorb leeren</button>
+        </div>
     </div>
+    <div id="cart-backdrop"></div>
+
+    <main>
+        <section class="shop-intro">
+            <h1>Hüttengym Shop</h1>
+            <p>Ausgewählte Produkte für dein Training.</p>
+        </section>
+
     <section class="produkt">
         <article class="produktcard">
             <img src="bilder/shaker.webp" alt="Hüttengym-Shaker">
             <h2>Hüttengym-Shaker</h2>
             <p>Ein Shaker mit 500 ml Fassungsvermögen für deinen Shake nach dem Training.</p>
-            <p class="preis">12.90 $</p>
-            <button type="button">In den Warenkorb</button>
+            <p class="preis">12,90 €</p>
+            <button type="button" data-name="Hüttengym-Shaker" data-price="1290">In den Warenkorb</button>
         </article>
         <article class="produktcard">
             <img src="bilder/handtuch.webp" alt="Hüttengym-Trainingshandtuch">
             <h2>Trainingshandtuch</h2>
             <p>Ein kompaktes Handtuch für deine Trainingstasche.</p>
-            <p class="preis">19.90 $</p>
-            <button type="button">In den Warenkorb</button>
+            <p class="preis">19,90 €</p>
+            <button type="button" data-name="Trainingshandtuch" data-price="1990">In den Warenkorb</button>
         </article>
         <article class="produktcard">
             <img src="bilder/hoodie.webp" alt="Hüttengym-Hoodie">
             <h2>Hüttengym-Hoodie</h2>
             <p>Ein gemütlicher Hoodie für den Heimweg nach dem Training.</p>
-            <p class="preis">49.90 $</p>
-            <button type="button">In den Warenkorb</button>
+            <p class="preis">49,90 €</p>
+            <button type="button" data-name="Hüttengym-Hoodie" data-price="4990">In den Warenkorb</button>
         </article>
         <article class="produktcard">
             <img src="bilder/saunapass.webp" alt="Hüttengym Saunapass">
             <h2>Saunapass</h2>
             <p>Ein SaunaPass um Abzuschalten und den Alltag zu vergessen </p>
-            <p class="preis"> 200$</p>
-            <button type="button">In den Warenkorb</button>
+            <p class="preis">200,00 €</p>
+            <button type="button" data-name="Saunapass" data-price="20000">In den Warenkorb</button>
         </article>
         <article class="produktcard">
             <img src="bilder/premium-jahrespass.webp" alt="Hüttengym jahresPass">
-            <h2>premium-jahrespass</h2>
-            <p>Ein jahresPass Premium um vollgas zu geben </p>
-            <p class="preis"> 500$</p>
-            <button type="button">In den Warenkorb</button>
+            <h2>Premium-Jahrespass</h2>
+            <p>Ein Jahrespass Premium, um voll durchzustarten.</p>
+            <p class="preis">500,00 €</p>
+            <button type="button" data-name="Premium-Jahrespass" data-price="50000">In den Warenkorb</button>
         </article>
         <article class="produktcard">
             <img src="bilder/zughilfen.webp" alt="Hüttengym-Zughilfen">
             <h2>Zughilfen</h2>
-            <p>Zughilfen um das maximlae aus deienm training rauszuholen</p>
-            <p class="preis"> 40$</p>
-            <button type="button">In den Warenkorb</button>
+            <p>Zughilfen, um das Maximum aus deinem Training herauszuholen.</p>
+            <p class="preis">40,00 €</p>
+            <button type="button" data-name="Zughilfen" data-price="4000">In den Warenkorb</button>
         </article>
     </section>
+    </main>
+
     <footer>
         <p>© 2026 Das Hüttengym</p>
         <p>Fitness und Wellness in den Schweizer Alpen</p>
@@ -78,90 +98,4 @@
 
     <script src="../javascript/script.js" type="module"></script>
 </body>
-=======
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hüttengym Shop</title>
-<link rel="stylesheet" href="/css/shop.css">
-</head>
-<body>
-
-<header>
-<h1>HÜTTENGYM</h1>
-<nav>
-<a href="/">Startseite</a>
-<a href="/galerie/">Galerie</a>
-<a href="/news-section/">News</a>
-<a href="/kursplan/">Kursplan</a>
-<a href="/signupform/">Anmeldung</a>
-<a href="/Historie/">Historie</a>
-<a href="/shop/">Shop</a>
-</nav>
-</header>
-
-<section class="intro">
-<h1>HÜTTENGYM SHOP</h1>
-<p>Exklusive Essentials für deinen aktiven Lifestyle.</p>
-</section>
-
-<section class="produkte">
-
-<div class="produkt">
-<div class="bild">🥤</div>
-<h2>Hüttengym Trinkflasche</h2>
-<p>Stilvolle Edelstahlflasche für dein Training.</p>
-<h3>29,90 €</h3>
-<button onclick="hinzufuegen('Trinkflasche',29.90)">In den Warenkorb</button>
-</div>
-
-<div class="produkt">
-<div class="bild">🧘</div>
-<h2>Hüttengym Yogamatte</h2>
-<p>Premium Yogamatte für Training und Entspannung.</p>
-<h3>59,90 €</h3>
-<button onclick="hinzufuegen('Yogamatte',59.90)">In den Warenkorb</button>
-</div>
-
-<div class="produkt">
-<div class="bild">🎒</div>
-<h2>Hüttengym Sporttasche</h2>
-<p>Elegante Sporttasche für deinen Gym-Alltag.</p>
-<h3>89,90 €</h3>
-<button onclick="hinzufuegen('Sporttasche',89.90)">In den Warenkorb</button>
-</div>
-
-</section>
-
-<section class="warenkorb">
-<h2>Dein Warenkorb</h2>
-<ul id="artikel"></ul>
-<h3>Gesamt: <span id="gesamt">0,00</span> €</h3>
-<button onclick="leeren()">Warenkorb leeren</button>
-</section>
-
-<footer>
-<p>© 2026 Hüttengym | Luxury Alpine Fitness</p>
-</footer>
-
-<script>
-let gesamt = 0;
-
-function hinzufuegen(name, preis) {
-gesamt += preis;
-let artikel = document.createElement("li");
-artikel.textContent = name + " - " + preis.toFixed(2).replace(".", ",") + " €";
-document.getElementById("artikel").appendChild(artikel);
-document.getElementById("gesamt").textContent = gesamt.toFixed(2).replace(".", ",");
-}
-
-function leeren() {
-gesamt = 0;
-document.getElementById("artikel").innerHTML = "";
-document.getElementById("gesamt").textContent = "0,00";
-}
-</script>
-
-</body>
 </html>
->>>>>>> feature/26507-galerie

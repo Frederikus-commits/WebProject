@@ -1,0 +1,101 @@
+.registration-page {
+    min-height: calc(100vh - 82px);
+    display: grid;
+    place-items: center;
+    padding: 50px 20px;
+    background-color: #ece9e2;
+}
+
+.registration-container {
+    width: 100%;
+}
+
+.registration-box {
+    width: min(420px, 100%);
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #252b29;
+    border: 1px solid #b89555;
+    border-radius: 12px;
+    color: white;
+}
+
+.registration-title {
+    margin: 0 0 8px;
+    color: #d7c49b;
+    text-align: center;
+}
+
+.registration-description {
+    margin: 0 0 25px;
+    color: #d7c49b;
+    text-align: center;
+}
+
+.registration-form {
+    display: grid;
+    gap: 18px;
+}
+
+.registration-field {
+    display: grid;
+    gap: 7px;
+}
+
+.registration-field label {
+    color: white;
+    font-weight: bold;
+}
+
+.registration-field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8d1c4;
+    border-radius: 5px;
+    background-color: white;
+    color: #252525;
+}
+
+.registration-field input:focus {
+    outline: none;
+    border-color: #b89555;
+}
+
+.registration-button {
+    width: 100%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #b89b72;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.registration-button:hover {
+    background-color: #92744d;
+}
+
+.registration-login-link {
+    margin: 20px 0 0;
+    text-align: center;
+}
+
+.registration-login-link a {
+    color: #d7c49b;
+    font-weight: bold;
+}
+
+.registration-login-link a:hover {
+    color: #b89555;
+}
+
+@media (max-width: 600px) {
+    .registration-page {
+        padding: 30px 12px;
+    }
+
+    .registration-box {
+        padding: 28px 20px;
+    }
+}

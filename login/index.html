@@ -20,32 +20,28 @@
             <a href="/login/">Login</a>
         </nav>
     </header>
-
     <main class="login-page">
         <section class="login-container" aria-labelledby="login-title">
             <div class="login-box">
                 <h1 id="login-title" class="login-title">Willkommen zurück</h1>
                 <p class="login-description">Melde dich bei deinem Hüttengym-Konto an.</p>
-
-                <form class="login-form" method="post">
+                <form class="login-form" id="loginForm">
                     <div class="form-field">
                         <label for="email">E-Mail-Adresse</label>
                         <input type="email" id="email" name="email" autocomplete="email" required>
                     </div>
-
                     <div class="form-field">
                         <label for="password">Passwort</label>
                         <input type="password" id="password" name="password" autocomplete="current-password" required>
                     </div>
-
                     <button class="login-button" type="submit">Anmelden</button>
                 </form>
-
                 <p class="login-signup-link">
-                    Noch kein Konto? <a href="/signupform/">Jetzt anmelden</a>
+                    Noch kein Konto? <a href="/registration/">Jetzt registrieren</a>
                 </p>
             </div>
         </section>
     </main>
+    <script src="/javascript/login.js"></script>
 </body>
 </html>

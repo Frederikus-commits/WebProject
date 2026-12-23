@@ -1,0 +1,55 @@
+:host {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font: inherit;
+}
+
+a,
+button {
+    color: inherit;
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover,
+button:hover {
+    color: #b89b72;
+}
+
+.account,
+.user-name {
+    display: inline-flex;
+    align-items: center;
+}
+
+.account {
+    gap: 10px;
+}
+
+.user-name {
+    gap: 7px;
+    white-space: nowrap;
+}
+
+svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+button {
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+[hidden] {
+    display: none !important;
+}

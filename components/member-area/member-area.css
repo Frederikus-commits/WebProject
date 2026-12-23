@@ -1,0 +1,45 @@
+:host {
+    display: grid;
+    min-height: 55vh;
+    place-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+section {
+    box-sizing: border-box;
+    width: min(560px, 100%);
+    padding: 36px;
+    border: 1px solid #b89555;
+    border-radius: 12px;
+    background: #252b29;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 16px;
+    color: #d7c49b;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 16px;
+    border-radius: 5px;
+    background: #b89b72;
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    background: #92744d;
+}
+
+[hidden] {
+    display: none !important;
+}

@@ -1,35 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mitglieder-bereich</title>
+    <title>Mitgliederbereich | Das Hüttengym</title>
     <link rel="stylesheet" href="/css/global.css">
     <link rel="stylesheet" href="/css/footer.css">
     <link rel="stylesheet" href="/css/header.css">
 </head>
 
 <body>
-        <header>
-        <h2><a href="/" aria-label="Das Hüttengym – Startseite">Das Hüttengym</a></h2>
+    <site-navigation></site-navigation>
 
-        <nav>
-            <a href="/">Startseite</a>
-            <a href="/galerie/">Galerie</a>
-            <a href="/news-section/">News</a>
-            <a href="/kursplan/">Kursplan</a>
-            <a href="/signupform/">Anmeldung</a>
-            <a href="/historie/">Historie</a>
-            <a href="/shop/">Shop</a>
-            <a href="/login/?hinweis=mitgliederbereich">Mitgliederbereich</a>
-            <a href="/login/">Login</a>
-        </nav>
-    </header>
-
-
+    <main>
+        <member-area></member-area>
+    </main>
     <footer>
         <p>© 2026 Das Hüttengym</p>
         <p>Fitness und Wellness in den Schweizer Alpen</p>
     </footer>
+    <script src="/javascript/component-template.js"></script>
+    <script src="/components/user-login/user-login.js"></script>
+    <script src="/components/site-navigation/site-navigation.js"></script>
+    <script src="/components/member-area/member-area.js"></script>
 </body>
 </html>

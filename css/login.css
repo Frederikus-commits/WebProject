@@ -84,6 +84,13 @@
     text-align: center;
 }
 
+.login-message {
+    min-height: 1.2em;
+    margin: 12px 0 0;
+    color: #f2c7a5;
+    text-align: center;
+}
+
 .login-signup-link a {
     color: #d7c49b;
     font-weight: bold;

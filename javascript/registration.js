@@ -22,14 +22,17 @@ formular.addEventListener("submit", function (event) {
         }
     }
 
-    benutzer.push({
+    const neuerBenutzer = {
         name: name,
         email: email,
         passwort: passwort
-    });
+    };
 
+    benutzer.push(neuerBenutzer);
     localStorage.setItem("benutzer", JSON.stringify(benutzer));
-
-    alert("Registrierung erfolgreich!");
-    window.location.href = "/login/";
+    localStorage.setItem("angemeldeterBenutzer", JSON.stringify({
+        name: neuerBenutzer.name,
+        email: neuerBenutzer.email
+    }));
+    window.location.href = "/";
 });

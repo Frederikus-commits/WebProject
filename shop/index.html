@@ -10,20 +10,7 @@
     <link rel="stylesheet" href="/css/shop.css">
 </head>
 <body class="shop-page">
-    <header>
-        <h2><a href="/" aria-label="Das Hüttengym – Startseite">Das Hüttengym</a></h2>
-        <nav aria-label="Hauptnavigation">
-            <a href="/">Startseite</a>
-            <a href="/galerie/">Galerie</a>
-            <a href="/news-section/">News</a>
-            <a href="/kursplan/">Kursplan</a>
-            <a href="/signupform/">Anmeldung</a>
-            <a href="/historie/">Historie</a>
-            <a href="/shop/">Shop</a>
-            <a href="/login/?hinweis=mitgliederbereich">Mitgliederbereich</a>
-            <a href="/login/">Login</a>
-        </nav>
-    </header>
+    <site-navigation></site-navigation>
 
     <button class="cart-button" type="button" aria-expanded="false" aria-controls="warenkorb">
         Warenkorb
@@ -49,6 +36,19 @@
             <h1>Hüttengym Shop</h1>
             <p>Ausgewählte Produkte für dein Training.</p>
         </section>
+
+    <template id="cart-item-template">
+        <li>
+            <span class="cart-item-name"></span>
+            <span class="cart-item-controls">
+                <button type="button" data-action="decrease">−</button>
+                <span class="cart-item-quantity"></span>
+                <button type="button" data-action="increase">+</button>
+                <button type="button" data-action="remove">Entfernen</button>
+            </span>
+            <strong class="cart-item-subtotal"></strong>
+        </li>
+    </template>
 
     <section class="produkt">
         <article class="produktcard">
@@ -102,5 +102,8 @@
     </footer>
 
     <script src="/javascript/shop.js"></script>
+    <script src="/javascript/component-template.js"></script>
+    <script src="/components/user-login/user-login.js"></script>
+    <script src="/components/site-navigation/site-navigation.js"></script>
 </body>
 </html>

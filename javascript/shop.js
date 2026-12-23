@@ -9,6 +9,7 @@ if (shop) {
     const closeButton = document.getElementById("cart-close");
     const clearButton = document.getElementById("cart-clear");
     const cartList = document.getElementById("warenkorb-liste");
+    const itemTemplate = document.getElementById("cart-item-template");
     const cartCount = document.getElementById("cart-count");
     const cartTotal = document.getElementById("cart-total");
     const emptyMessage = document.getElementById("warenkorb-leer");
@@ -54,18 +55,25 @@ if (shop) {
             count += item.quantity;
             total += item.price * item.quantity;
 
-            const row = document.createElement("li");
-            row.innerHTML = `
-                <span class="cart-item-name"></span>
-                <span class="cart-item-controls">
-                    <button type="button" data-action="decrease" data-index="${index}" aria-label="${item.name} Menge verringern">−</button>
-                    <span>${item.quantity}</span>
-                    <button type="button" data-action="increase" data-index="${index}" aria-label="${item.name} Menge erhöhen">+</button>
-                    <button type="button" data-action="remove" data-index="${index}" aria-label="${item.name} entfernen">Entfernen</button>
-                </span>
-                <strong>${formatPrice(item.price * item.quantity)}</strong>
-            `;
+            const row = itemTemplate.content.firstElementChild.cloneNode(true);
             row.querySelector(".cart-item-name").textContent = item.name;
+            row.querySelector(".cart-item-quantity").textContent = String(item.quantity);
+            row.querySelector(".cart-item-subtotal").textContent =
+                formatPrice(item.price * item.quantity);
+
+            const actionLabels = {
+                decrease: "Menge verringern",
+                increase: "Menge erhöhen",
+                remove: "entfernen"
+            };
+            row.querySelectorAll("button[data-action]").forEach((button) => {
+                button.dataset.index = String(index);
+                button.setAttribute(
+                    "aria-label",
+                    `${item.name} ${actionLabels[button.dataset.action]}`
+                );
+            });
+
             cartList.appendChild(row);
         });
 

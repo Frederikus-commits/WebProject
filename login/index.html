@@ -10,20 +10,7 @@
     <link rel="stylesheet" href="/css/login.css">
 </head>
 <body>
-    <header class="site-header">
-        <h2 class="site-title"><a href="/">Das Hüttengym</a></h2>
-        <nav aria-label="Hauptnavigation">
-            <a href="/">Startseite</a>
-            <a href="/galerie/">Galerie</a>
-            <a href="/news-section/">News</a>
-            <a href="/kursplan/">Kursplan</a>
-            <a href="/signupform/">Anmeldung</a>
-            <a href="/historie/">Historie</a>
-            <a href="/shop/">Shop</a>
-            <a href="/login/?hinweis=mitgliederbereich">Mitgliederbereich</a>
-            <a href="/login/">Login</a>
-        </nav>
-    </header>
+    <site-navigation></site-navigation>
     <main class="login-page">
         <section class="login-container" aria-labelledby="login-title">
             <div class="login-box">
@@ -40,6 +27,7 @@
                     </div>
                     <button class="login-button" type="submit">Anmelden</button>
                 </form>
+                <p class="login-message" id="loginMessage" role="status" aria-live="polite"></p>
                 <p class="login-signup-link">
                     Noch kein Konto? <a href="/registration/">Jetzt registrieren</a>
                 </p>
@@ -47,5 +35,8 @@
         </section>
     </main>
     <script src="/javascript/login.js"></script>
+    <script src="/javascript/component-template.js"></script>
+    <script src="/components/user-login/user-login.js"></script>
+    <script src="/components/site-navigation/site-navigation.js"></script>
 </body>
 </html>

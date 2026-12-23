@@ -1,12 +1,9 @@
 const loginFormular = document.getElementById("loginForm");
-
-const query = new URLSearchParams(window.location.search);
-if (query.get("hinweis") === "mitgliederbereich") {
-    alert("Du musst dich anmelden, um den Mitgliederbereich zu öffnen.");
-}
+const loginMessage = document.getElementById("loginMessage");
 
 loginFormular.addEventListener("submit", function (event) {
     event.preventDefault();
+    loginMessage.textContent = "";
 
     let email = document.getElementById("email").value.trim().toLowerCase();
     let passwort = document.getElementById("password").value;
@@ -14,11 +11,14 @@ loginFormular.addEventListener("submit", function (event) {
 
     for (let i = 0; i < benutzer.length; i++) {
         if (benutzer[i].email === email && benutzer[i].passwort === passwort) {
-            alert("Login erfolgreich!");
+            localStorage.setItem("angemeldeterBenutzer", JSON.stringify({
+                name: benutzer[i].name,
+                email: benutzer[i].email
+            }));
             window.location.href = "/";
             return;
         }
     }
 
-    alert("E-Mail oder Passwort ist falsch!");
+    loginMessage.textContent = "E-Mail oder Passwort ist falsch.";
 });

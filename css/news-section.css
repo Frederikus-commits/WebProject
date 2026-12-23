@@ -1,3 +1,9 @@
+.news-page {
+    background-image: url("../assets/bilder/alpine-background-optimized.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
 .news-section {
     max-width: 1100px;
     margin: 0 auto;

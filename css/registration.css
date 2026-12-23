@@ -4,6 +4,9 @@
     place-items: center;
     padding: 50px 20px;
     background-color: #ece9e2;
+    background-image: url("../assets/bilder/alpine-background-optimized.jpg");
+    background-size: cover;
+    background-position: center;
 }
 
 .registration-container {

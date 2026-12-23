@@ -32,7 +32,7 @@ h1 {
 }
 .trial-training {
     padding: 100px 50px;
-    background-image: url("../signupform/bilder/gyminterior.png");
+    background-image: url("../signupform/bilder/gyminterior.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -42,7 +42,7 @@ h1 {
 }
 .registration{
     background-image: 
-    url("../signupform/bilder/Hut.png");
+    url("../signupform/bilder/Hut.jpg");
     background-position: center;
     background-size: cover;
     background-attachment: scroll;

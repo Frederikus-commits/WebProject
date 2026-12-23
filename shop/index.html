@@ -4,9 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hüttengym Shop</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/shop.css">
 </head>
-<body>
+<body class="shop-page">
     <header>
         <h2><a href="/" aria-label="Das Hüttengym – Startseite">Das Hüttengym</a></h2>
         <nav aria-label="Hauptnavigation">
@@ -17,6 +20,7 @@
             <a href="/signupform/">Anmeldung</a>
             <a href="/historie/">Historie</a>
             <a href="/shop/">Shop</a>
+            <a href="/login/?hinweis=mitgliederbereich">Mitgliederbereich</a>
             <a href="/login/">Login</a>
         </nav>
     </header>
@@ -48,42 +52,42 @@
 
     <section class="produkt">
         <article class="produktcard">
-            <img src="bilder/shaker.webp" alt="Hüttengym-Shaker">
+            <img src="bilder/shaker.webp" alt="Hüttengym-Shaker" loading="lazy" decoding="async">
             <h2>Hüttengym-Shaker</h2>
             <p>Ein Shaker mit 500 ml Fassungsvermögen für deinen Shake nach dem Training.</p>
             <p class="preis">12,90 €</p>
             <button type="button" data-name="Hüttengym-Shaker" data-price="1290">In den Warenkorb</button>
         </article>
         <article class="produktcard">
-            <img src="bilder/handtuch.webp" alt="Hüttengym-Trainingshandtuch">
+            <img src="bilder/handtuch.webp" alt="Hüttengym-Trainingshandtuch" loading="lazy" decoding="async">
             <h2>Trainingshandtuch</h2>
             <p>Ein kompaktes Handtuch für deine Trainingstasche.</p>
             <p class="preis">19,90 €</p>
             <button type="button" data-name="Trainingshandtuch" data-price="1990">In den Warenkorb</button>
         </article>
         <article class="produktcard">
-            <img src="bilder/hoodie.webp" alt="Hüttengym-Hoodie">
+            <img src="bilder/hoodie.webp" alt="Hüttengym-Hoodie" loading="lazy" decoding="async">
             <h2>Hüttengym-Hoodie</h2>
             <p>Ein gemütlicher Hoodie für den Heimweg nach dem Training.</p>
             <p class="preis">49,90 €</p>
             <button type="button" data-name="Hüttengym-Hoodie" data-price="4990">In den Warenkorb</button>
         </article>
         <article class="produktcard">
-            <img src="bilder/saunapass.webp" alt="Hüttengym Saunapass">
+            <img src="bilder/saunapass.webp" alt="Hüttengym Saunapass" loading="lazy" decoding="async">
             <h2>Saunapass</h2>
             <p>Ein SaunaPass um Abzuschalten und den Alltag zu vergessen </p>
             <p class="preis">200,00 €</p>
             <button type="button" data-name="Saunapass" data-price="20000">In den Warenkorb</button>
         </article>
         <article class="produktcard">
-            <img src="bilder/premium-jahrespass.webp" alt="Hüttengym jahresPass">
+            <img src="bilder/premium-jahrespass.webp" alt="Hüttengym jahresPass" loading="lazy" decoding="async">
             <h2>Premium-Jahrespass</h2>
             <p>Ein Jahrespass Premium, um voll durchzustarten.</p>
             <p class="preis">500,00 €</p>
             <button type="button" data-name="Premium-Jahrespass" data-price="50000">In den Warenkorb</button>
         </article>
         <article class="produktcard">
-            <img src="bilder/zughilfen.webp" alt="Hüttengym-Zughilfen">
+            <img src="bilder/zughilfen.webp" alt="Hüttengym-Zughilfen" loading="lazy" decoding="async">
             <h2>Zughilfen</h2>
             <p>Zughilfen, um das Maximum aus deinem Training herauszuholen.</p>
             <p class="preis">40,00 €</p>
@@ -97,6 +101,6 @@
         <p>Fitness und Wellness in den Schweizer Alpen</p>
     </footer>
 
-    <script src="../javascript/script.js" type="module"></script>
+    <script src="/javascript/shop.js"></script>
 </body>
 </html>

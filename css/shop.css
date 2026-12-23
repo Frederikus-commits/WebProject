@@ -3,6 +3,12 @@ header {
     position: relative;
 }
 
+.shop-page {
+    background-image: url("../assets/bilder/alpine-background-optimized.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
 .shop-intro {
     text-align: center;
     padding: 55px 20px 20px;

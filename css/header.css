@@ -19,7 +19,14 @@
  nav a {
      color: white;
      text-decoration: none;
-     margin-left: 15px;
+ }
+
+ nav {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 15px;
  }
 
  nav a:hover {
@@ -35,10 +42,10 @@
 
      nav {
          margin-top: 15px;
+         gap: 10px;
      }
 
      nav a {
          display: inline-block;
-         margin: 5px;
      }
  }

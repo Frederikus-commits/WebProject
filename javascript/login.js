@@ -1,5 +1,10 @@
 const loginFormular = document.getElementById("loginForm");
 
+const query = new URLSearchParams(window.location.search);
+if (query.get("hinweis") === "mitgliederbereich") {
+    alert("Du musst dich anmelden, um den Mitgliederbereich zu öffnen.");
+}
+
 loginFormular.addEventListener("submit", function (event) {
     event.preventDefault();
 

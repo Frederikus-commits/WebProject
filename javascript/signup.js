@@ -1,5 +1,15 @@
 const signup = document.querySelector(".registration");
 if (signup) {
+const membershipForm = document.getElementById("membershipForm");
+const membershipFormNotice = document.getElementById("membershipFormNotice");
+
+if (membershipForm && membershipFormNotice) {
+    membershipForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        membershipFormNotice.hidden = false;
+    });
+}
+
 document.addEventListener("DOMContentLoaded", function () {
     trainerAuswahl();
     tarifAuswahl();

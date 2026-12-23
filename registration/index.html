@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrierung | Das Hüttengym</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h2 class="site-title"><a href="/">Das Hüttengym</a></h2>
+        <nav aria-label="Hauptnavigation">
+            <a href="/">Startseite</a>
+            <a href="/galerie/">Galerie</a>
+            <a href="/news-section/">News</a>
+            <a href="/kursplan/">Kursplan</a>
+            <a href="/signupform/">Anmeldung</a>
+            <a href="/historie/">Historie</a>
+            <a href="/shop/">Shop</a>
+            <a href="/login/">Login</a>
+        </nav>
+    </header>
+    <main class="registration-page">
+        <section class="registration-container" aria-labelledby="registration-title">
+            <div class="registration-box">
+                <h1 id="registration-title" class="registration-title">Konto erstellen</h1>
+                <p class="registration-description">Registriere dich für das Hüttengym.</p>
+                <form class="registration-form" id="registrationForm">
+                    <div class="registration-field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="registration-field">
+                        <label for="email">E-Mail-Adresse</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="registration-field">
+                        <label for="password">Passwort</label>
+                        <input type="password" id="password" name="password" autocomplete="new-password" required>
+                    </div>
+                    <div class="registration-field">
+                        <label for="password-confirm">Passwort bestätigen</label>
+                        <input type="password" id="password-confirm" name="password-confirm" autocomplete="new-password" required>
+                    </div>
+                    <button class="registration-button" type="submit">Registrieren</button>
+                </form>
+                <p class="registration-login-link">
+                    Bereits ein Konto? <a href="/login/">Zum Login</a>
+                </p>
+            </div>
+        </section>
+    </main>
+    <script src="/javascript/registration.js"></script>
+</body>
+</html>
